@@ -17,16 +17,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Karanam-Gowtham/Leetcode-solutions-java/tree/master/0547-number-of-provinces) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Karanam-Gowtham/Leetcode-solutions-java/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Karanam-Gowtham/Leetcode-solutions-java/tree/master/0547-number-of-provinces) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Karanam-Gowtham/Leetcode-solutions-java/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Karanam-Gowtham/Leetcode-solutions-java/tree/master/0547-number-of-provinces) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Karanam-Gowtham/Leetcode-solutions-java/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Karanam-Gowtham/Leetcode-solutions-java/tree/master/0547-number-of-provinces) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Karanam-Gowtham/Leetcode-solutions-java/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
